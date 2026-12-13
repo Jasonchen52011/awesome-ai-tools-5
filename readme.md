@@ -181,6 +181,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [TryMusic](https://trymusic.ai/) - Browser AI song generator that turns text or lyrics into full tracks (covers, extend, stems)
 - [Calligrapher.ai](https://www.calligrapher.ai/) - Generate realistic computer handwriting
 - [BeatMusic](https://beatmusic.ai/) - AI music generator that turns a mood, style or your lyrics into original songs with vocals
+- [VocalMe](https://vocalme.app/) - AI Music Generator that turns a prompt or your lyrics into full songs with vocals
 
 ## Development Tools
 - [agent-qa](https://vostride.com) - Natural-language web and mobile QA through CLI/MCP, with persistent memidex memory, validated self-improvement and reviewable evidence.
